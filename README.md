@@ -96,7 +96,3 @@ The settings are saved in `telegram.json` in plain text. Never commit this file.
 ## Privacy
 
 Snapshots and logs may contain personal data. Only monitor places where you have permission to do so.
-
-## License
-
-Licensed under [AGPL-3.0](LICENSE), in line with the Ultralytics YOLO license.
