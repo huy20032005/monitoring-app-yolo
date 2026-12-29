@@ -33,7 +33,6 @@ vision-monitoring-system/
 ├── docs/images/                   # Screenshots and demo GIFs
 ├── telegram.example.json          # Sample Telegram configuration
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
