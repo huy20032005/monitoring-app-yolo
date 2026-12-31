@@ -22,9 +22,9 @@ Python, Ultralytics YOLO, OpenCV, ByteTrack, CustomTkinter, NumPy, Pillow, Teleg
 ## Project Structure
 
 ```
-vision-monitoring-system/
+monitoring-app-yolo/
 ├── src/
-│   ├── Main.py   # Entry point and user interface
+│   ├── MonitoringApplication.py   # Entry point and user interface
 │   ├── vision_engine.py           # Video reading, inference, pose and logging
 │   ├── zone.py                    # Zones, counting lines and intrusion logic
 │   ├── notifier.py                # Telegram notifications
