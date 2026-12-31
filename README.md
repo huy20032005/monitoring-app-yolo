@@ -1,4 +1,4 @@
-# Real-Time Vision Monitoring System
+# Real-Time Basic Monitoring System
 
 A desktop application that monitors webcam, IP camera (RTSP) and video file streams in real time. It detects and tracks objects, recognizes human postures, watches user-defined zones and counting lines, and sends alerts.
 
